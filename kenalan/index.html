@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hai, Kenalan Yuk! 🐱</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Slide 1: Awal Klik -->
+        <div class="slide slide-1 active" id="slide1">
+            <div class="content">
+                <button class="start-btn" onclick="nextSlide(2)">Klik aku dong! ✨</button>
+                <div class="decorations">
+                    <span>🌸</span>
+                    <span>⭐</span>
+                    <span>🌈</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Terima Kasih -->
+        <div class="slide slide-2" id="slide2">
+            <div class="content">
+                <h1>Hai! 👋</h1>
+                <p class="thankyou">Terimakasih udah mampir</p>
+                <div class="emoji-heart">❤️ 🧡 💛 💚 💙 💜</div>
+                <p class="love-text">Love you! 💕</p>
+                <button class="next-btn" onclick="nextSlide(3)">Lanjut Yuk! 🚀</button>
+            </div>
+        </div>
+
+        <!-- Slide 3: Perkenalan Galang -->
+        <div class="slide slide-3" id="slide3">
+            <div class="content">
+                <div class="profile">
+                    <div class="avatar">
+                        <span class="avatar-emoji">🐻</span>
+                    </div>
+                    <h1>Aku Galang! ✨</h1>
+                    <p class="greeting">Yuk, kenalan! 🤗</p>
+                </div>
+
+                <div class="info-cards">
+                    <div class="card">
+                        <span class="card-emoji">🎂</span>
+                        <h3>Tanggal Lahir</h3>
+                        <p>[26]</p>
+                    </div>
+
+                    <div class="card">
+                        <span class="card-emoji">📍</span>
+                        <h3>Domisili</h3>
+                        <p>[sidoarjo mepet surabaya]</p>
+                    </div>
+
+                    <div class="card">
+                        <span class="card-emoji">🎮</span>
+                        <h3>Hobi</h3>
+                        <p>[apa yaaaa]</p>
+                    </div>
+
+                    <div class="card">
+                        <span class="card-emoji">🎵</span>
+                        <h3>Musik Favorit</h3>
+                        <p>[semua suka]</p>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <p>Yuk mabar! 🎮</p>
+                    <div class="links">
+                        <a href="#" class="social-btn">Instagram</a>
+                        <a href="#" class="social-btn">Discord</a>
+                        <a href="#" class="social-btn">TikTok</a>
+                    </div>
+                </div>
+
+                <button class="restart-btn" onclick="nextSlide(1)">Main Lagi 🔄</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
